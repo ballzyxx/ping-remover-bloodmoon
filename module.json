@@ -22,6 +22,5 @@
         "ngsp_100",
         "ngsp_92"
     ],
-    "disableAutoUpdate": false,
-    "drmKey": "LEGACY"
+    "disableAutoUpdate": false
 }
