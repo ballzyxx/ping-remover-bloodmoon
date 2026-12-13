@@ -1,5 +1,40 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.1.0 (2026-12-13)
+
+Every skill of all 99 race/class types was compared with this server's skill files (`UserSkillData`, buffs, animations). Everything below now matches the server. The skill data fixes are in a new plain-JS plugin, `libs/custom_plugins/server_audit_sync.js`. It changes the loaded skill data and never edits the skill files.
+
+### Fixed
+- **Skills while knocked up, pushed or staggered** (all classes): the mod refused every skill during a reaction, even ones the server allows (Backstep, dodges, jaunts, Shadow Jump, Rolling Reload, Retaliate, Stone Skin...). The press still reached the server, so the skill ran there unseen and you snapped. The mod now reads the server's flags: in the air → `useSkillWhileAirReaction`, pushed → `useSkillWhileBulldozer`, other reactions → `useSkillWhileReaction`.
+- **Chains** (which skill a press turns into during another skill), now the same as the server in every case checked:
+  - Lancer Super Leap after Shield Bash / Shield Barrage: the normal leap, not the short chained one.
+  - Warrior Blade Waltz → Blade Draw / Rain of Blows / Traverse Cut: the normal versions.
+  - Warrior Blade Waltz buff redirect: not used while a skill of category 2042/561 runs.
+  - Sorcerer Arcane Pulse after Mana Siphon: the instant overcharged shot.
+  - Berserker Flatten after Axe Block / Thunder Strike / Lethal Strike, Unbreakable after Unleashed, Raze after Punishing Strike.
+  - Brawler Punch from Flying Kick and other skills (low levels no longer turn into the chained version), Rhythmic Blows, Flying Kick after Infuriate.
+  - Gunner Scattershot and others after Remote Trigger / Modular Weapon System, Rocket Jump.
+  - Reaper Grim Strike, Sundering Strike, Double Shear, Death Spiral chained versions.
+  - Ninja Quick Attack, Valkyrie Godsfall.
+- **Skill lengths** (when the mod ends a skill on its own): Archer Wind Walk, Mystic Thrall of Protection / Wrath / Life / Vengeance, Valkyrie Shining Crescent 2nd swing, Sorcerer Implosion / Ice Lances, Priest Divine Prayer, Ninja Burning Heart VII and others (40 fixes).
+- **Hit times** the mod lines up with: Mystic curses and thralls, Priest Plague of Exhaustion, Ninja Bladestorm / Chakra Thrust / Boomerang Shuriken, Lancer Shield Counter, Gunner Remote Trigger, Valkyrie Shining Crescent.
+- **Buffs** (128 fixes; differences 13,713 → 5,601. The rest are buffs the server gives from passives, glyphs or a sub-skill id, and timings within about 30 ms):
+  - Valkyrie Ragnarok Shining Crescent gets 10155053, so a fast 2nd press shows the Ragnarok 2nd hit.
+  - Lancer glyph 22060 (Onslaught +25 % speed) is kept until Onslaught.
+  - Gunner 10152010 only on Time Bomb, Arcane Barrage and Rolling Reload.
+  - Slayer Full Charge 301600: Unsheathe charges +0.4, not +0.6.
+  - Berserker Bloodlust II no fake +40 % speed; Fiery Rage VI speed buff predicted.
+  - Archer Windsong buffs, trap speed perks kept until the next trap; Sorcerer Mana Boost II; Priest Healing Circle chain buff; Brawler Growing Fury / Mounting Rage; Lancer Leash III / Guardian Barrier, mount and event buffs no longer removed; Mystic Thrall Augmentation; icon-only buffs.
+- **Gunner Command: Recall**: next skill from 100 ms like the server, not 1950 ms.
+- **Sorcerer Fusion with no marks**: the short cast (360120) is no longer refused.
+- **Jaunt distance**: 350 like the server (was 334).
+- **Brawler Meat Grinder**: the server doesn't put you behind the target, so the mod no longer moves you there; you land where the server says.
+- **Reaper Grim Strike I**: no lunge while standing still.
+
+### Checked, unchanged
+- Mystic / Priest Resurrect, Summon: Group, Berserker Fiery Rage, Warrior Binding Sword, Brawler Meat Grinder lengths already match the server (a timed looping animation lasts its set time at skill speed).
+- Smoke Bomb, Corruption Ring and Binding Scythes hit every 50-100 ms for as long as they last; their hit times stay as they were.
+
 ## 1.0.9 (2026-12-13)
 
 ### Fixed

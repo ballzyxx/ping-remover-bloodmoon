@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "0360002f303a7f480ec297d1c90b9f48ac8dac8dad0f11ec4a840841201fe591",
+        "CHANGELOG.md": "dc8804218a4dacec43ba3a9ba231b2cf72dfbf1132eff529421c0fd0bd1d0727",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -9,17 +9,18 @@
         "libs/classes/action.js": "0ccbaba655aff8a7a73b981793975c8f42a48666dbc4b18ed76769882b6e0c03",
         "libs/classes/command.js": "bedef38db4b2da1c1d6de37f83f0ff7d56e73cba65ef84d41fcc3bd6001c15ef",
         "libs/classes/cooldown.js": "d6b2a16d310df70c22f6c1abc934d4c88499371bf1d4c92c5ab667ffbe652376",
-        "libs/classes/crowd_control.js": "9d94eb002cc3154bd988df5bc478cfb332f12bc9cabb9919246b55229ec7e55c",
+        "libs/classes/crowd_control.js": "cd893201222ea343a10314ebb4f60a64e1f87e462b08964840a21a215b942d19",
         "libs/classes/datacenter.js": "ca1cf35f8219f7474b1a64a1af9cb48d8d654484aae51828bf5f1e0a1625077b",
         "libs/classes/effects.js": "7a1d280fd63d1f53d40534388b44b71fbf31c53c641196c1dcf2125d3f440c24",
-        "libs/classes/hardcoded.js": "e1dc91410a33e35581343b0b696295fe73b323afc0b1cbc688106ff58562327d",
+        "libs/classes/hardcoded.js": "c7c5c1fbdc4b23386cdae7329d846c03b1db520945f33dc49d88f5da81ec8712",
         "libs/classes/last.js": "db36bc5c18d35aa284ab31e8610b4aae57a07a2f372c83720abc910d380de917",
         "libs/classes/log.js": "505f52b0d952d8dcec44998bac77958a499dd41cea2d135db8fcdca172321203",
         "libs/classes/ping.js": "55581e27b8845a19348ee877f9a1ba7a34a2bf5f97f60677e38323fa4bc4c87a",
         "libs/classes/position.js": "895e1e6bc22e94fd0c8b8732edbf86acd34d7a4a0f79726da7c7cf389f6a2aed",
         "libs/classes/settings.js": "81d2bd4ba8538884232865aafa060bca26f5c438e68f095f166c5c5bf7a2bb83",
-        "libs/classes/skills.js": "5d7ab1f119693206a12c51a8825836b8c4b5fc5a1948b86e09be79ec2b470dd3",
+        "libs/classes/skills.js": "fc806305be7510bdfb93d8fa467e358c40b00aa68719ab813b10f9fc6efb340a",
         "libs/classes/utils.js": "e23cdf7629ff0b11074000b48dd0fef7296acb6f691e31220a4a77f8f48473bb",
+        "libs/custom_plugins/server_audit_sync.js": "3c7312b94786ec92fcfc100f9c1ad48107f18661b2a5a682f3947762e10c2a3c",
         "libs/custom_plugins/server_skill_sync.js": "8e38209ac26c39caa57a3f5a08dabfe4bffe6b113208efe789ac8ab7420f0446",
         "libs/custom_plugins/slayer_server_sync.js": "0ecf0d8dcf8961352636d324ad71576005b622167e250aeb0686e741059239d3",
         "libs/custom_plugins/valkyrie_cooldowns.js": "76404998efdc6078230e94a596f1bd1c4a065906231a088859fd8d59bbb881e5",
@@ -35,7 +36,7 @@
         "libs/plugins/crowd_control.js": "e84e8919a59380c553b308a1e941839f417d65eb8f2613e5657d7c6f1dd3f15e",
         "libs/plugins/debug.js": "0fb9c81e9c980d993eac0d19f2e64828d14980488745545a2dc6b808e68520eb",
         "libs/plugins/emulation.js": "6376edfe48753028635dbec27934d860039174a6f0fc23927d11f8deb34badbe",
-        "libs/plugins/emulation_effects.js": "adb592bbc74c3c7848caa882a75578f9ba2ebf7863c49bc5c72a0d9b2fe92fbd",
+        "libs/plugins/emulation_effects.js": "55ca57dc0de23e2ecf898a76c6b080d882a315d90ea1865adfb0fa212b0c1ee8",
         "libs/plugins/hardcoded.js": "c01200ee0b555e18770ab194fc4503fd0e1d464fad751bb69c4cf9f3aeb2faf3",
         "libs/plugins/items.js": "b704265c9222d4d2f64010be14364410f37e8374bcfd21563d6dfd3480f40fac",
         "libs/plugins/lockons.js": "30ea78469fdf21bea0744dcaf61b72a418c7dfb0766c4d9c69b34d1f0e5930b6",
@@ -43,7 +44,7 @@
         "libs/plugins/projectiles.js": "c937e6970bf103178c8d575a1fe9d2e4dd8772b37a05e4f19bf1a2216827512c",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "81f2e4ef68c8c14bcae38b225d34677a3ebf4f956dc318455e57bd20c828f7ac",
+        "module.json": "a8501dc021ef786d45e06ceb462565191aaaa750f7b150a4e96ce4a87be50497",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"

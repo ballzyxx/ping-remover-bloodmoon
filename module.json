@@ -1,6 +1,6 @@
 {
     "name": "ping-remover-legacy",
-    "version": "1.0.9",
+    "version": "1.1.0",
     "author": "ballzyxx",
     "description": "Ping-Remover (patch 100) with Arcane Pulse stage-timer guards",
     "options": {
