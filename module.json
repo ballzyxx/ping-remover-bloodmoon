@@ -1,22 +1,24 @@
 {
-    "name": "ping-remover-legacy",
-    "version": "1.1.0",
+    "name": "ping-remover-bloodmoon",
+    "version": "1.1.1",
     "author": "ballzyxx",
-    "description": "Ping-Remover (patch 100) with Arcane Pulse stage-timer guards",
+    "description": "Ping-Remover for the Bloodmoon TERA server (patch 100)",
     "options": {
-        "guiName": "Ping-Remover (patch 100)"
+        "guiName": "Ping-Remover (Bloodmoon)"
     },
     "dependencies": {
         "library": "https://raw.githubusercontent.com/tera-private-toolbox/library/master/module.json",
         "ping": "https://git.teragame.su/tera/ping/raw/master/module.json"
     },
     "servers": [
-        "https://raw.githubusercontent.com/ballzyxx/ping-remover-legacy/main/",
-        "https://cdn.jsdelivr.net/gh/ballzyxx/ping-remover-legacy@main/"
+        "https://raw.githubusercontent.com/ballzyxx/ping-remover-bloodmoon/main/",
+        "https://cdn.jsdelivr.net/gh/ballzyxx/ping-remover-bloodmoon@main/"
     ],
     "conflicts": [
         "ping-remover-agaia",
         "ping-remover",
+        "ping-remover-asura",
+        "ping-remover-legacy",
         "skill-prediction",
         "ngsp",
         "ngsp_100",

@@ -1,4 +1,10 @@
-# Ping-Remover Legacy — Changelog
+# Ping-Remover Bloodmoon — Changelog
+
+## 1.1.1 (2026-12-13)
+
+### Changed
+- Renamed from ping-remover-legacy to **ping-remover-bloodmoon** ("Ping-Remover (Bloodmoon)" in Toolbox), because it is made for the Bloodmoon TERA server. The GitHub repo is now `ballzyxx/ping-remover-bloodmoon`, and the update addresses in `module.json` point there. Nothing changed in how the mod plays.
+- `module.json` conflicts now also list `ping-remover-asura` and `ping-remover-legacy`. Those mods only know the old name, so Toolbox still never runs two ping removers together.
 
 ## 1.1.0 (2026-12-13)
 

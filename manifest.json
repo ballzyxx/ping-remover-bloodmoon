@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "dc8804218a4dacec43ba3a9ba231b2cf72dfbf1132eff529421c0fd0bd1d0727",
+        "CHANGELOG.md": "cb98242be789c0781139066b0505d0aa1f2f663d90829030129c671110c40df6",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -20,7 +20,7 @@
         "libs/classes/settings.js": "81d2bd4ba8538884232865aafa060bca26f5c438e68f095f166c5c5bf7a2bb83",
         "libs/classes/skills.js": "fc806305be7510bdfb93d8fa467e358c40b00aa68719ab813b10f9fc6efb340a",
         "libs/classes/utils.js": "e23cdf7629ff0b11074000b48dd0fef7296acb6f691e31220a4a77f8f48473bb",
-        "libs/custom_plugins/server_audit_sync.js": "3c7312b94786ec92fcfc100f9c1ad48107f18661b2a5a682f3947762e10c2a3c",
+        "libs/custom_plugins/server_audit_sync.js": "13264f19d18f3e0f447ab9723987ccf65fb52d0dd5a8f6bf939ccfb1e565be08",
         "libs/custom_plugins/server_skill_sync.js": "8e38209ac26c39caa57a3f5a08dabfe4bffe6b113208efe789ac8ab7420f0446",
         "libs/custom_plugins/slayer_server_sync.js": "0ecf0d8dcf8961352636d324ad71576005b622167e250aeb0686e741059239d3",
         "libs/custom_plugins/valkyrie_cooldowns.js": "76404998efdc6078230e94a596f1bd1c4a065906231a088859fd8d59bbb881e5",
@@ -44,7 +44,7 @@
         "libs/plugins/projectiles.js": "c937e6970bf103178c8d575a1fe9d2e4dd8772b37a05e4f19bf1a2216827512c",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "68adcf5aa2abe59d7cfa2f79d1dda5122c653ec2604545e0a2084a8520970cce",
+        "module.json": "ed4c23e88851bea4175a9a107813e72800f66358fa674ef4fc1c811312a84dcc",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"
