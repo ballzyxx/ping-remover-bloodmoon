@@ -1,5 +1,20 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.9 (2026-12-13)
+
+### Fixed
+- **Berserker freeze during Unleash**: skill 120330 points back to itself while Unleash is up, so the skill check looped forever, froze Toolbox and disconnected you. The redirect is now applied once, and the loop is capped.
+- **HP/MP bars jumping back**: attack-speed buffs (Lancer Adrenaline Rush, Berserker skills 8/21/34/35/37, Priest 35) resent the last full stat update, with old HP, MP and resource. They now send the current values.
+- **Buff icon vanishing early**: when a skill re-applies a buff the server keeps as it is (e.g. Brawler 10153006), the mod removed the icon. It now restores the server's remaining time instead.
+- **Stun with no buffs tracked**: no more Toolbox error; the stun's own start sets the early-end timer.
+- **Gunner skill 43 fired quickly**: each server projectile now goes to its own shot, and held hits go out under their own projectile id. Shots the server never confirms are dropped after 5 s.
+- **Campfire cooldowns**: only your own campfire status counts, each cooldown is counted once per tick (it ran about 5x too fast), and the party-in-combat check now reads `inCombat`.
+- **Login timer**: each login no longer adds another 0.5 s position timer.
+- **First skill after Toolbox start**: no error for Gunner Mana Missiles and Berserker Evasive Smash.
+- **"Can't use that skill now"**: only hidden during a skill or right after one ends (it was always hidden).
+- **PvP jaunt check**: the "player in your path" angle is now the real angle; a player behind you no longer blocks the jaunt prediction.
+- **Retaliate**: only your own type-9 action end is blocked, not everyone's.
+
 ## 1.0.8 (2026-12-06)
 
 ### Fixed
