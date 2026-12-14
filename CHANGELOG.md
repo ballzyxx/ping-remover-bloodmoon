@@ -1,5 +1,10 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.4 (2026-12-14)
+
+### Fixed
+- **Valkyrie Backstab pressed too early**: Super Valkyrie presses Backstab while the running skill can't be cancelled by it yet (after Glaive Strike, Bloodflower, the Shining Crescent 2nd hit, Ground Bash). The mod takes a press early only within about 80 ms + jitter of the moment it may cancel. A press before that was sent anyway with "skill failed" on screen, the server refused it, and Super Valkyrie pressed again up to about 200 ms later (13 Backstabs in two rotations; after Glaive Strike, Bloodflower and the Shining Crescent 2nd hit, Backstab started up to 160 ms later than the server allowed). Now such a press is held and handed to the mod at the first moment the mod itself would take it, checked every 5 ms; from there the mod handles it as usual. In a replay of both rotations, every held Backstab went out after the copies the server had refused and no later than the copy it took: up to 115-135 ms sooner after Glaive Strike and the Shining Crescent 2nd hit (the logs don't show the server's exact cut-off; if the first copy is still early, the mod's own retries send it again within 80 ms). A wait over 400 ms is not held. Repeat Backstab presses during a hold are merged into it, and pressing any other skill drops the held Backstab. New plain-JS plugin `libs/custom_plugins/valkyrie_backstab_hold.js`; `pr bshold` turns it off and on.
+
 ## 1.1.3 (2026-12-14)
 
 ### Fixed

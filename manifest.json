@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "ea3c47dd159af9bcd557f89bd718376b85d92de3f3fc4c9054fe3cca9b1c08c3",
+        "CHANGELOG.md": "7be70dd58db71fc06fac586fbf5c4818ae19efa80e87fc54ee6c74be4cdea066",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -23,6 +23,7 @@
         "libs/custom_plugins/server_audit_sync.js": "13264f19d18f3e0f447ab9723987ccf65fb52d0dd5a8f6bf939ccfb1e565be08",
         "libs/custom_plugins/server_skill_sync.js": "8e38209ac26c39caa57a3f5a08dabfe4bffe6b113208efe789ac8ab7420f0446",
         "libs/custom_plugins/slayer_server_sync.js": "0ecf0d8dcf8961352636d324ad71576005b622167e250aeb0686e741059239d3",
+        "libs/custom_plugins/valkyrie_backstab_hold.js": "e921f7282c7925e7b20b957451205ac5044bb5c46fbd8b1b68d0124c990e6207",
         "libs/custom_plugins/valkyrie_backstab_spot.js": "1b04e2c24e5bb560c9fa64e343870023fcff6b20247229822f0cdb3b6f91b4f0",
         "libs/custom_plugins/valkyrie_cooldowns.js": "76404998efdc6078230e94a596f1bd1c4a065906231a088859fd8d59bbb881e5",
         "libs/custom_plugins/valkyrie_evasion.js": "c153de30b6fb72d7a2e40990175cb188fb09f77002e15a6727d2fb236c7f9a2c",
@@ -47,7 +48,7 @@
         "libs/plugins/projectiles.js": "c937e6970bf103178c8d575a1fe9d2e4dd8772b37a05e4f19bf1a2216827512c",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "96659d83246d398040ef9b2bd373da963cbde6328b2de039bd81544b17ada5c6",
+        "module.json": "203407181a421d84c9234fe4171a025df5ce3b22bcd6eeb446a4d57c6f58ad51",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"
