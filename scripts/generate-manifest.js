@@ -7,7 +7,9 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'manifest.json');
 
-const SKIP_DIR = new Set(['.git', 'logs', 'scripts', 'skills']);
+// skills/ is listed (1.1.5): the mod needs skills/<gender>/<race>/<class>.json and installs from Toolbox's list
+// only get what is listed here. Those files contain zero bytes, so sha256() below hashes their exact bytes.
+const SKIP_DIR = new Set(['.git', 'logs', 'scripts']);
 const SKIP_FILE = new Set([
     'module.config.json',
     '.gitignore',

@@ -1,5 +1,10 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.5 (2026-12-14)
+
+### Fixed
+- **Did nothing when installed from Toolbox's Get more mods list**: the skill data (`skills/<gender>/<race>/<class>.json`, 99 files) was left out of `manifest.json` since September, so Toolbox never downloaded it. Without it the mod says "No support for the class" (debug log only) and does nothing. The files are in the manifest again (hashed by their exact bytes); a Toolbox that has the mod without them downloads them (about 51 MB) on its next start. Copies that already have them download nothing.
+
 ## 1.1.4 (2026-12-14)
 
 ### Fixed
