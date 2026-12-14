@@ -1,5 +1,11 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.3 (2026-12-14)
+
+### Fixed
+- **Valkyrie Backstab snap**: the mod puts you behind the target at its full radius, but this server puts you 20 units closer. The server's own move then pulled you those 20 units every time (seen on every Backstab in two rotations, on three different targets). Now the mod's move uses the distance the server used for that kind of target, read from the server's move after each Backstab; until it has seen one, it uses 20 units closer. Players are only changed after a Backstab on a player was seen. New plain-JS plugin `libs/custom_plugins/valkyrie_backstab_spot.js`; `pr backstab` turns it off and on.
+- **Valkyrie re-sent presses**: after a press, the mod re-sends it up to 4 times, 20 ms apart, in case the server refused it for being early. It only stopped when the server started a skill later than your measured ping after the press. This server answers in about 10 ms, so the mod re-sent nearly every press after the server had already started it, and the server refused or ignored the copies (one rotation: 623 copies, 40 refusals; Spinning Death's refusals reached the game). Now a copy is dropped once the server has started that skill, or another version of it, after the press. Copies before that still go out, so a press that was too early is still retried (17 such presses in two rotations, all kept). New plain-JS plugin `libs/custom_plugins/valkyrie_retry_stop.js`; `pr retries` turns it off and on.
+
 ## 1.1.2 (2026-12-14)
 
 ### Fixed

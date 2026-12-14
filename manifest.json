@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "436af36ddb485f2fdc4cd699ba42e37d4564356587eda60ee33c61ed5b4e548f",
+        "CHANGELOG.md": "ea3c47dd159af9bcd557f89bd718376b85d92de3f3fc4c9054fe3cca9b1c08c3",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -23,9 +23,11 @@
         "libs/custom_plugins/server_audit_sync.js": "13264f19d18f3e0f447ab9723987ccf65fb52d0dd5a8f6bf939ccfb1e565be08",
         "libs/custom_plugins/server_skill_sync.js": "8e38209ac26c39caa57a3f5a08dabfe4bffe6b113208efe789ac8ab7420f0446",
         "libs/custom_plugins/slayer_server_sync.js": "0ecf0d8dcf8961352636d324ad71576005b622167e250aeb0686e741059239d3",
+        "libs/custom_plugins/valkyrie_backstab_spot.js": "1b04e2c24e5bb560c9fa64e343870023fcff6b20247229822f0cdb3b6f91b4f0",
         "libs/custom_plugins/valkyrie_cooldowns.js": "76404998efdc6078230e94a596f1bd1c4a065906231a088859fd8d59bbb881e5",
         "libs/custom_plugins/valkyrie_evasion.js": "c153de30b6fb72d7a2e40990175cb188fb09f77002e15a6727d2fb236c7f9a2c",
         "libs/custom_plugins/valkyrie_ghost_guard.js": "3092a3ac1a015c9f60294257dd667b5de7f6c9cf0b3ca2050db2690ed3c4298f",
+        "libs/custom_plugins/valkyrie_retry_stop.js": "df91fb8140b87b375079948b10fac5ba60b6ef865f0b0c6acfe1e27890bd3ef0",
         "libs/custom_plugins/valkyrie_runeburst.js": "ea395e04c5adf1c70faac7a00847fe0f932ca333bcb9d7489c7d24b5d11c0f48",
         "libs/enums/classes.js": "fe756abe87be2aa27fc88f81adbe600c02ca146c5a65e04499a5ae2202ae4ce0",
         "libs/enums/hooks.js": "9635e5879b094e8672cba4f18c10f601ea2e050d5c98ed389b6e6db74e0f95e0",
@@ -45,7 +47,7 @@
         "libs/plugins/projectiles.js": "c937e6970bf103178c8d575a1fe9d2e4dd8772b37a05e4f19bf1a2216827512c",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "febc39ff716733927e7cddca9b45ec455b1ffc8387c6fa0c4118fd8760c1f5cf",
+        "module.json": "96659d83246d398040ef9b2bd373da963cbde6328b2de039bd81544b17ada5c6",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"
