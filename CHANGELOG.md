@@ -1,5 +1,12 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.2 (2026-12-14)
+
+### Fixed
+- **Valkyrie ghost skills**: the mod shows a skill as soon as you press it. When the server then ignored or refused the press, the animation stayed on screen until your next press, but nothing happened on the server. Seen with the Shining Crescent 2nd hit pressed just after the server allows it, and Gungnir's Bite or Ground Bash pressed during Maelstrom. Now, if the server has not started the skill in time (ping + 2 × jitter + the mod's retries + 60 ms), the animation is ended, and you are put back where you were if it moved you. If the server starts it later after all, it is shown then.
+- **Valkyrie wrong skill version**: the screen sometimes showed another version of a skill than the server ran, for example the chained Leaping Slash (stays in place) while the server did the normal one (leaps forward), so you jumped about 126 units. It also happened when Dream Slash or Twilight Waltz ended on screen a little before the server. Now, when the server starts another version of the same skill, the animation restarts as the server's version. Before, the mod only did this after a server chain end.
+- New plain-JS plugin `libs/custom_plugins/valkyrie_ghost_guard.js`. `libs/plugins/emulation.js` gets one line so the plugin can restart an animation the way the mod itself does. Only for Valkyrie. `pr ghost` turns it off and on and says how often it stepped in.
+
 ## 1.1.1 (2026-12-13)
 
 ### Changed
