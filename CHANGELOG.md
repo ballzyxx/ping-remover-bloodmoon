@@ -1,5 +1,20 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.6 (2026-12-15)
+
+### Fixed
+- **Gunner Command: Recall after a relog**: each login as a Gunner added the Recall hooks again without removing the old ones. After going back to a Gunner from character select, a press during Recall showed "can't use that skill" once per login, and a press held for after Recall was sent once per login. The old hooks are now removed before hooking again.
+- **Never-ending buffs**: the server marks a buff that does not run out with the duration 0x7FFFFFFF. The mod took your ping off that value too, so the client got a 24.8-day buff, and the mod set a 24.8-day end timer. Such buffs are now passed on unchanged, with no end timer. Buffs with a real duration work as before.
+- **Mod files changed while Toolbox runs**: the mod reloads a file under `libs/` when it changes.
+  - A file caught half-written (or broken) threw an error out of the file watcher; it is now logged and the running version stays.
+  - A file caught empty unloaded that part of the mod until the next change; it now keeps the running version.
+  - `libs/classes/skills.js` and `libs/classes/cooldown.js` are no longer reloaded while Toolbox runs: the custom plugins (server skill sync, Valkyrie dodges) add to them, and a reload silently dropped those changes. The Toolbox log says to restart Toolbox to use the new file.
+- **Small**:
+  - `pr tracker` before any skill: shows 0, not NaN.
+  - The check that undoes a predicted buff the server did not confirm now uses the mod's own timer, so it stops when the mod unloads.
+  - No Toolbox error when a block succeeds before your first skill press, or when the mod is loaded in the middle of a skill.
+  - The stun list read from the client data is filled again (it stayed empty; nothing uses it yet).
+
 ## 1.1.5 (2026-12-14)
 
 ### Fixed
