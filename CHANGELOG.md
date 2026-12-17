@@ -1,5 +1,16 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.7 (2026-12-17)
+
+### Changed
+- **The ping mod now comes from [ballzyxx/ping](https://github.com/ballzyxx/ping)** (before: git.teragame.su/tera/ping). Ping-Remover reads your ping and jitter from it. That copy has these fixes:
+  - The ping measuring no longer stops when another mod blocks a ping answer (the ping froze until the next loading screen).
+  - `maxPingCacheSize` keeps exactly that many measurements; 1 or a bad value no longer makes the ping Infinity.
+  - Loaded or reloaded while in the game, it measures at once (it did not measure until the next loading screen, so the ping stayed 0).
+  - `toolbox load ping` works again after an unload, and `ping` no longer shows NaN before the first measurement.
+  - With `usingVPN: false`: the output of ConnectionStats.exe is read line by line (split lines gave a ping of 0 or NaN), and if the program cannot start or stops, it measures through the game server instead of a Toolbox error or a frozen ping.
+- Toolbox installs a dependency only when it is missing: a ping you already have keeps updating from where it came from. To switch, close Toolbox, delete the `mods\ping` folder and start Toolbox again.
+
 ## 1.1.6 (2026-12-15)
 
 ### Fixed

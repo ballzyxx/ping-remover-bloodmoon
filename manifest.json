@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "d7cbea9f8ed7b902edacb6a9c4e6b49b54c3237b2f7ec464aad32c00addab7f8",
+        "CHANGELOG.md": "b9961b5da66d61855bbe6cb6fd2142af0cee9e69c93d64a615a02f1af0ca490d",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -48,7 +48,7 @@
         "libs/plugins/projectiles.js": "c937e6970bf103178c8d575a1fe9d2e4dd8772b37a05e4f19bf1a2216827512c",
         "libs/plugins/recall.js": "b2face85646bfbd20c195acfbdba93d11f5ffb5a46187056ce2c38c38b48b71f",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "f1729cc75f404fc18053df57c54a70019d4c10f0201a8c51eeceda2b49345232",
+        "module.json": "e3c0b228c0eb05e8c251da9d1963e4272296752fa9d601eff2c99ed524bdbabc",
         "skills/female/aman/Archer.json": "555c6e068d468db8996deed660e563366f79f428ee1f4e9a3dcf6fb7e62df1d0",
         "skills/female/aman/Berserker.json": "eb062bd4390ebc67f2f4f09b95496cb5ad52763911d968d59b2807c48855634e",
         "skills/female/aman/Lancer.json": "564665b93cdc522b7d0bc6ee8330eb0ee3880a8f9b0ecad546aab9629e9618df",
