@@ -1,6 +1,6 @@
 {
     "name": "ping-remover-bloodmoon",
-    "version": "1.1.7",
+    "version": "1.1.8",
     "author": "ballzyxx",
     "description": "Ping-Remover for the Bloodmoon TERA server (patch 100)",
     "options": {

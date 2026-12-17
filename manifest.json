@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "b9961b5da66d61855bbe6cb6fd2142af0cee9e69c93d64a615a02f1af0ca490d",
+        "CHANGELOG.md": "4abb7f4ff9dcdb79cc8f6d27824361860dbd448cbc94c3c9d22e46d4d43a6a6e",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -30,6 +30,8 @@
         "libs/custom_plugins/valkyrie_ghost_guard.js": "3092a3ac1a015c9f60294257dd667b5de7f6c9cf0b3ca2050db2690ed3c4298f",
         "libs/custom_plugins/valkyrie_retry_stop.js": "df91fb8140b87b375079948b10fac5ba60b6ef865f0b0c6acfe1e27890bd3ef0",
         "libs/custom_plugins/valkyrie_runeburst.js": "ea395e04c5adf1c70faac7a00847fe0f932ca333bcb9d7489c7d24b5d11c0f48",
+        "libs/custom_plugins/warrior_dash_guard.js": "c03bff9bda401ec8a9a68e5c0d09fea06f8e2649a60e131486dd9c3149b78431",
+        "libs/custom_plugins/warrior_ghost_guard.js": "c19c6e0e549997a9b25c6a4f2291ffd77659767de2685ee76001ef5b3eeb886f",
         "libs/enums/classes.js": "fe756abe87be2aa27fc88f81adbe600c02ca146c5a65e04499a5ae2202ae4ce0",
         "libs/enums/hooks.js": "9635e5879b094e8672cba4f18c10f601ea2e050d5c98ed389b6e6db74e0f95e0",
         "libs/plugins/abnormality.js": "a477cd6c5dc94b90cb2a842f7ab7cfe2ff804a4eb426e1aeb97bc70aa0a801c1",
@@ -39,7 +41,7 @@
         "libs/plugins/cooldown.js": "975fca6ac6fa7c75dd123a27ae71e0d44de579143cb331d19391e187aa112701",
         "libs/plugins/crowd_control.js": "e84e8919a59380c553b308a1e941839f417d65eb8f2613e5657d7c6f1dd3f15e",
         "libs/plugins/debug.js": "0fb9c81e9c980d993eac0d19f2e64828d14980488745545a2dc6b808e68520eb",
-        "libs/plugins/emulation.js": "5c84e8c704522f76d0ef6492102d59b4a13c1fc68af58bb986142c7c7c06ab9b",
+        "libs/plugins/emulation.js": "e1102ae9908c579bc2b94ab5043a5808b3df841da002bcf8e32194d33d4b26d6",
         "libs/plugins/emulation_effects.js": "55ca57dc0de23e2ecf898a76c6b080d882a315d90ea1865adfb0fa212b0c1ee8",
         "libs/plugins/hardcoded.js": "c01200ee0b555e18770ab194fc4503fd0e1d464fad751bb69c4cf9f3aeb2faf3",
         "libs/plugins/items.js": "b704265c9222d4d2f64010be14364410f37e8374bcfd21563d6dfd3480f40fac",
@@ -48,7 +50,7 @@
         "libs/plugins/projectiles.js": "c937e6970bf103178c8d575a1fe9d2e4dd8772b37a05e4f19bf1a2216827512c",
         "libs/plugins/recall.js": "b2face85646bfbd20c195acfbdba93d11f5ffb5a46187056ce2c38c38b48b71f",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "e3c0b228c0eb05e8c251da9d1963e4272296752fa9d601eff2c99ed524bdbabc",
+        "module.json": "72c6df8a2e66bb4650a72ea2deea700389fb928827a73a17d273ae9fb0324e42",
         "skills/female/aman/Archer.json": "555c6e068d468db8996deed660e563366f79f428ee1f4e9a3dcf6fb7e62df1d0",
         "skills/female/aman/Berserker.json": "eb062bd4390ebc67f2f4f09b95496cb5ad52763911d968d59b2807c48855634e",
         "skills/female/aman/Lancer.json": "564665b93cdc522b7d0bc6ee8330eb0ee3880a8f9b0ecad546aab9629e9618df",

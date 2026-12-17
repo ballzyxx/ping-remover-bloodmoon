@@ -1,5 +1,14 @@
 # Ping-Remover Bloodmoon — Changelog
 
+## 1.1.8 (2026-12-17)
+
+### Fixed (Warrior)
+- **Charging Slash that never happened**: when the server refused the dash (pressed just before the server ended the running skill, here 66 ms before the end of Combative Strike), the mod's own re-sends of the dash stopped as soon as the screen moved on to the slash. It then sent only the slash, five times; the server can't start the slash without the dash, so it refused all five, wrote five "CR_NOT_CONNECTED_DASHSHOT_SKILL" cheat lines to its log, and the screen showed a Charging Slash that did nothing (0.45 s). Now the dash is sent again 20 ms after each refusal (up to 4 times, the mod's own retry count), the slash is held until the server took the dash and then sent at once, and if the server never takes the dash the slash is not sent. After the server started the slash, the mod's re-sent copies of it are dropped. In a replay of a 4½-minute Warrior log (24 Charging Slashes), the one that failed would have started on the server 48 ms after the screen with no refused slash; the other 23 were not touched. New plain-JS plugin `libs/custom_plugins/warrior_dash_guard.js`; `pr wdash` turns it off and on.
+- **Ghost skills (Warrior ghost guard)**: the ghost guard the Valkyrie has since 1.1.2 now also runs for the Warrior: a skill the screen shows but the server never starts is ended on screen (and the character put back if the fake animation moved it), another version started by the server is shown instead, and a late server start is shown then. The wait counts at most 200 ms of the mod's re-sends (Blade Waltz has 20 re-sends, 400 ms, longer than its ghost lasted; the server took all 101 real Blade Waltzes of the log within 200 ms). In the replay it acted once, on the only ghost (Blade Waltz shown after the chained Blade Draw while the server refused it), ending it after 280 ms instead of 410 ms; nothing else was touched. New plain-JS plugin `libs/custom_plugins/warrior_ghost_guard.js`; `pr wghost` turns it off and on. The Valkyrie plugins are unchanged.
+
+### Changed
+- `libs/plugins/emulation.js` offers `bmRawSend(name, event)`: sends a skill press to the server without the mod handling it as a new press (used by the Charging Slash fix so the dash is not shown a second time).
+
 ## 1.1.7 (2026-12-17)
 
 ### Changed
